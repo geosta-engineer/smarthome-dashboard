@@ -39,7 +39,7 @@ IoT Devices (MQTT Publish)
         │
         ▼
 ┌──────────────────┐
-│  Mosquitto Broker │
+│  Mosquitto Broker│
 └────────┬─────────┘
          │ MQTT Subscribe
          ▼
@@ -49,17 +49,17 @@ IoT Devices (MQTT Publish)
 │  │ MQTT Client │  │  REST API     │  │
 │  │  (mqtt.js)  │  │  /api/v1/*    │  │
 │  └──────┬──────┘  └──────┬────────┘  │
-│         └────────┬────────┘          │
+│         └────────┬───────┘           │
 │              WebSocket               │
 │          (ws broadcast)              │
 └──────────────────┬───────────────────┘
                    │ HTTPS / WS
                    ▼
-         ┌─────────────────┐
-         │   React 18 SPA  │
-         │  Chart.js panels│
-         │  Device controls│
-         └─────────────────┘
+         ┌──────────────────┐
+         │   React 18 SPA   │
+         │  Chart.js panels │
+         │  Device controls │
+         └──────────────────┘
                    │
                    ▼
              MongoDB 6
