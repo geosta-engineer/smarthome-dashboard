@@ -1,6 +1,6 @@
 # 🏠 SmartHome Dashboard
 
-> 🔒 **Source code is private.** This repository is a project showcase only. For inquiries, visit [my portfolio](https://geosta-engineer.github.io/gs-portfolio/) or contact giorgos.stavaras@gmail.com
+> 🔒 **Source code is private.** This repository is a project showcase only. For inquiries, visit [my portfolio](https://gstavaras.com/) or contact giorgos@gstavaras.com
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-18-339933?style=flat-square&logo=node.js&logoColor=white)
@@ -68,4 +68,4 @@ IoT Devices (MQTT Publish)
 
 ## 📬 Contact
 
-Built by [Giorgos Stavaras](https://geosta-engineer.github.io/gs-portfolio/)
+Built by [Giorgos Stavaras](https://gstavaras.com/)
